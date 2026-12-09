@@ -58,8 +58,8 @@
     "DownloadLinkUpdate": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/estatekeeper/latest.zip",
     "DownloadLinkTesting": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/estatekeeper/testing.zip",
     "IconUrl": "https://raw.githubusercontent.com/Renomaly/Renomaly-Plugins/main/icons/estatekeeper.png",
-    "LastUpdate": 1796812530,
-    "TestingAssemblyVersion": "0.1.0.61",
+    "LastUpdate": 1796814445,
+    "TestingAssemblyVersion": "0.1.0.62",
     "TestingDalamudApiLevel": 15
   }
 ]
