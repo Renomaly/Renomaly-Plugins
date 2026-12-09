@@ -35,7 +35,7 @@
     "Author": "Renomaly",
     "Name": "EstateKeeper",
     "InternalName": "EstateKeeper",
-    "AssemblyVersion": "0.1.0.30",
+    "AssemblyVersion": "0.1.0.32",
     "Description": "Tracks lottery deadlines, entries across your characters, claim and demolition reminders, housing budgets and furnishing wishlists. Plot availability comes from PaissaDB, the service behind PaissaHouse.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Renomaly/EstateKeeper",
@@ -58,6 +58,6 @@
     "DownloadLinkUpdate": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/estatekeeper/latest.zip",
     "DownloadLinkTesting": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/estatekeeper/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/Renomaly/Renomaly-Plugins/main/icons/estatekeeper.png",
-    "LastUpdate": 1796797606
+    "LastUpdate": 1796797986
   }
 ]
