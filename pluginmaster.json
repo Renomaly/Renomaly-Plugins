@@ -1,0 +1,62 @@
+[
+  {
+    "Author": "Renomaly",
+    "Name": "ChromaLink",
+    "InternalName": "ChromaLink",
+    "AssemblyVersion": "1.0.0.0",
+    "Punchline": "Make the people you care about stand out: nameplates, chat and alerts by group.",
+    "Description": "Sort players into groups (FC, friends, party, linkshells, hand-picked…) and give each group its own nameplate colours, prefixes, titles and icons, chat formatting and alerts. Open with /chromalink.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Renomaly/Renomaly-Plugins",
+    "Tags": [
+      "nameplate",
+      "chat",
+      "ui",
+      "social",
+      "free company",
+      "friends"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": true,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "DownloadLinkInstall": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/chromalink/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/chromalink/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/chromalink/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Renomaly/Renomaly-Plugins/main/icons/chromalink.png"
+  },
+  {
+    "Author": "Renomaly",
+    "Name": "EstateKeeper",
+    "InternalName": "EstateKeeper",
+    "AssemblyVersion": "0.1.0.24",
+    "Description": "Tracks lottery deadlines, entries across your characters, claim and demolition reminders, housing budgets and furnishing wishlists. Plot availability comes from PaissaDB, the service behind PaissaHouse.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Renomaly/EstateKeeper",
+    "Tags": [
+      "housing",
+      "lottery",
+      "estate",
+      "planner"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Plan housing lotteries, bids and estate upkeep across all your characters.",
+    "AcceptsFeedback": true,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/estatekeeper/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/estatekeeper/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/estatekeeper/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Renomaly/Renomaly-Plugins/main/icons/estatekeeper.png",
+    "LastUpdate": 1796792588
+  }
+]
