@@ -57,10 +57,10 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://github.com/Renomaly/EstateKeeper/releases/download/v0.1.0.255/EstateKeeper.zip",
     "DownloadLinkUpdate": "https://github.com/Renomaly/EstateKeeper/releases/download/v0.1.0.255/EstateKeeper.zip",
-    "TestingAssemblyVersion": "0.1.0.263",
+    "TestingAssemblyVersion": "0.1.0.264",
     "TestingDalamudApiLevel": 15,
     "DownloadLinkTesting": "https://github.com/Renomaly/EstateKeeper/releases/download/testing/EstateKeeper.zip",
     "DownloadCount": 19,
-    "LastUpdate": 1797031911
+    "LastUpdate": 1797032666
   }
 ]
