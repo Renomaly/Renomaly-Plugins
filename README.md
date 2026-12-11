@@ -18,7 +18,7 @@ Custom Dalamud plugin repository for Renomaly's plugins.
 | Plugin | About |
 | --- | --- |
 | ChromaLink | Nameplate, chat and alert styling for groups of players you care about. Builds are on the [chromalink release](https://github.com/Renomaly/Renomaly-Plugins/releases/tag/chromalink); the source is private. |
-| EstateKeeper | Housing lottery deadlines, entries across characters, plot watchlist and estate reminders. Builds are on the [estatekeeper release](https://github.com/Renomaly/Renomaly-Plugins/releases/tag/estatekeeper); the source is private. |
+| EstateKeeper | Your FFXIV housing companion: open plots ranked by winning chance, lottery entries across characters, watchlist and estate reminders. Source and builds: [Renomaly/EstateKeeper](https://github.com/Renomaly/EstateKeeper). |
 
 ## How this repo is updated
 
