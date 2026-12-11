@@ -35,7 +35,7 @@
     "Author": "Renomaly",
     "Name": "EstateKeeper",
     "InternalName": "EstateKeeper",
-    "AssemblyVersion": "0.1.0.231",
+    "AssemblyVersion": "0.1.0.240",
     "Description": "Your FFXIV housing companion. Browse open plots ranked by your estimated winning chance, with entry counts, when they were scanned and expected entries at the close; compare plots side by side and keep a watchlist. Track lottery deadlines and entries across all your characters, results, claims and refunds, and get demolition reminders for your homes. Plan budgets, housing goals, furnishings and relocations. Plot data comes live from PaissaDB, the service behind PaissaHouse.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Renomaly/EstateKeeper",
@@ -50,17 +50,17 @@
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/Renomaly/Renomaly-Plugins/main/icons/estatekeeper.png",
     "Punchline": "Plan housing lotteries, entries and estate upkeep across all your characters.",
     "AcceptsFeedback": true,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Renomaly/EstateKeeper/releases/download/v0.1.0.231/EstateKeeper.zip",
-    "DownloadLinkUpdate": "https://github.com/Renomaly/EstateKeeper/releases/download/v0.1.0.231/EstateKeeper.zip",
-    "TestingAssemblyVersion": "0.1.0.239",
+    "DownloadLinkInstall": "https://github.com/Renomaly/EstateKeeper/releases/download/v0.1.0.240/EstateKeeper.zip",
+    "DownloadLinkUpdate": "https://github.com/Renomaly/EstateKeeper/releases/download/v0.1.0.240/EstateKeeper.zip",
+    "TestingAssemblyVersion": "0.1.0.240",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Renomaly/EstateKeeper/releases/download/testing/EstateKeeper.zip",
-    "IconUrl": "https://raw.githubusercontent.com/Renomaly/Renomaly-Plugins/main/icons/estatekeeper.png",
+    "DownloadLinkTesting": "https://github.com/Renomaly/EstateKeeper/releases/download/v0.1.0.240/EstateKeeper.zip",
     "DownloadCount": 9,
-    "LastUpdate": 1796992428
+    "LastUpdate": 1796992534
   }
 ]
