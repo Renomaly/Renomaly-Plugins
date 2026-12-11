@@ -36,7 +36,7 @@
     "Name": "EstateKeeper",
     "InternalName": "EstateKeeper",
     "AssemblyVersion": "0.1.0.197",
-    "Description": "Tracks lottery deadlines, entries across your characters, claim and demolition reminders, housing budgets and furnishing wishlists. Plot availability comes from PaissaDB, the service behind PaissaHouse.",
+    "Description": "Your FFXIV housing companion. Browse open plots ranked by your estimated winning chance, with entry counts, when they were scanned and expected entries at the close; compare plots side by side and keep a watchlist. Track lottery deadlines and entries across all your characters, results, claims and refunds, and get demolition reminders for your homes. Plan budgets, housing goals, furnishings and relocations. Plot data comes live from PaissaDB, the service behind PaissaHouse.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Renomaly/EstateKeeper",
     "Tags": [
