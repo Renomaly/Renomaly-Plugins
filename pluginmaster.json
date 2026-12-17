@@ -35,7 +35,7 @@
     "Author": "Renomaly",
     "Name": "EstateKeeper",
     "InternalName": "EstateKeeper",
-    "AssemblyVersion": "0.1.0.507",
+    "AssemblyVersion": "0.1.0.531",
     "Description": "Your FFXIV housing companion. Browse open plots by your estimated winning chance, keep a watchlist, and track lottery entries, results and refunds across all your characters. Demolition reminders, visitor alerts and an Address Book. Plan decoration projects with a Shopping Planner, and try automatic shopping as an opt-in beta. Plot data comes live from PaissaDB. EstateKeeper never updates PaissaDB or uploads anything: entry counts come from players using the separate PaissaHouse plugin.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Renomaly/EstateKeeper",
@@ -55,12 +55,12 @@
     "AcceptsFeedback": true,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Renomaly/EstateKeeper/releases/download/v0.1.0.507/EstateKeeper.zip",
-    "DownloadLinkUpdate": "https://github.com/Renomaly/EstateKeeper/releases/download/v0.1.0.507/EstateKeeper.zip",
+    "DownloadLinkInstall": "https://github.com/Renomaly/EstateKeeper/releases/download/v0.1.0.531/EstateKeeper.zip",
+    "DownloadLinkUpdate": "https://github.com/Renomaly/EstateKeeper/releases/download/v0.1.0.531/EstateKeeper.zip",
     "TestingAssemblyVersion": "0.1.0.531",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Renomaly/EstateKeeper/releases/download/testing/EstateKeeper.zip",
+    "DownloadLinkTesting": "https://github.com/Renomaly/EstateKeeper/releases/download/v0.1.0.531/EstateKeeper.zip",
     "DownloadCount": 61,
-    "LastUpdate": 1797468611
+    "LastUpdate": 1797468631
   }
 ]
