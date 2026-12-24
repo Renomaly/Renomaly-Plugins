@@ -18,6 +18,7 @@ Custom Dalamud plugin repository for Renomaly's plugins.
 | Plugin | About |
 | --- | --- |
 | ChromaLink | Nameplate, chat and alert styling for groups of players you care about. Builds are on the [chromalink release](https://github.com/Renomaly/Renomaly-Plugins/releases/tag/chromalink); the source is private. |
+| Curio | Testing build. See which mounts, minions, emotes and other collectables you're missing, how to get each one, and what to go for next. Needs plugin testing builds turned on in Dalamud's settings. Builds are on the [curio release](https://github.com/Renomaly/Renomaly-Plugins/releases/tag/curio); the source is private. |
 | EstateKeeper | Your FFXIV housing companion: open plots ranked by winning chance, lottery entries across characters, watchlist and estate reminders. Source and builds: [Renomaly/EstateKeeper](https://github.com/Renomaly/EstateKeeper). |
 
 ## How this repo is updated
