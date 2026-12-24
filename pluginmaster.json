@@ -62,5 +62,39 @@
     "DownloadLinkTesting": "https://github.com/Renomaly/EstateKeeper/releases/download/testing/EstateKeeper.zip",
     "DownloadCount": 124,
     "LastUpdate": 1798083401
+  },
+  {
+    "Author": "Renomaly",
+    "Name": "Curio",
+    "InternalName": "Curio",
+    "AssemblyVersion": "0.1.0.57",
+    "Description": "Curio for FFXIV shows which mounts, minions, emotes, orchestrion rolls, hairstyles, bardings and Triple Triad cards your character is missing, how to get each one, and what to go for next. Buttons show the way on the map or teleport you to the nearest aetheryte. Information on how to get items comes from FFXIV Collect, a separate fan site that Curio isn't connected to. Open it with /curio.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Renomaly/Renomaly-Plugins",
+    "Tags": [
+      "collection",
+      "mounts",
+      "minions",
+      "emotes",
+      "orchestrion",
+      "triple triad"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "See which collectables you are missing and what to go for next.",
+    "AcceptsFeedback": true,
+    "IconUrl": "https://raw.githubusercontent.com/Renomaly/Renomaly-Plugins/main/icons/curio.png",
+    "IsHide": false,
+    "IsTestingExclusive": true,
+    "TestingAssemblyVersion": "0.1.0.57",
+    "TestingDalamudApiLevel": 15,
+    "DownloadLinkInstall": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/curio/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/curio/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/curio/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1798122133
   }
 ]
