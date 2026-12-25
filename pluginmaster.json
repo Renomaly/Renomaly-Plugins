@@ -35,8 +35,8 @@
     "Author": "Renomaly",
     "Name": "Curio",
     "InternalName": "Curio",
-    "AssemblyVersion": "0.1.0.59",
-    "Description": "Curio for FFXIV shows which mounts, minions, emotes, orchestrion rolls, hairstyles, bardings and Triple Triad cards your character is missing, how to get each one, and what to go for next. Buttons show the way on the map or teleport you to the nearest aetheryte. Information on how to get items comes from FFXIV Collect, a separate fan site that Curio isn't connected to. Open it with /curio.",
+    "AssemblyVersion": "0.1.0.73",
+    "Description": "Curio for FFXIV shows which mounts, minions, emotes, orchestrion rolls, hairstyles, bardings, Triple Triad cards, fashion accessories and facewear your character is missing, how to get each one, and what to go for next. Buttons show the way on the map or teleport you to the nearest aetheryte. Information on how to get items comes from FFXIV Collect, a separate fan site that Curio isn't connected to. Open it with /curio.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Renomaly/Renomaly-Plugins",
     "Tags": [
@@ -45,7 +45,9 @@
       "minions",
       "emotes",
       "orchestrion",
-      "triple triad"
+      "triple triad",
+      "fashion accessories",
+      "facewear"
     ],
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
@@ -57,13 +59,13 @@
     "AcceptsFeedback": true,
     "IsHide": false,
     "IsTestingExclusive": true,
-    "TestingAssemblyVersion": "0.1.0.59",
+    "TestingAssemblyVersion": "0.1.0.73",
     "TestingDalamudApiLevel": 15,
     "DownloadLinkInstall": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/curio/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/curio/latest.zip",
     "DownloadLinkTesting": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/curio/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1798124398
+    "LastUpdate": 1798157849
   },
   {
     "Author": "Renomaly",
