@@ -35,7 +35,7 @@
     "Author": "Renomaly",
     "Name": "Curio",
     "InternalName": "Curio",
-    "AssemblyVersion": "0.1.0.107",
+    "AssemblyVersion": "0.1.0.113",
     "Description": "Find out what your character is missing, and what to go for next.\n\n• See what you own and what's missing: mounts, minions, emotes, orchestrion rolls, hairstyles, bardings, Triple Triad cards, fashion accessories and facewear.\n• Listen to orchestrion rolls before you get them.\n• Get suggestions with reasons, and pin your own goals.\n• See what you can start today, and what your currency can buy.\n• Show the way on the map, or teleport to the nearest aetheryte.\n\nOpen it with /curio. Information on how to get items comes from FFXIV Collect, a separate fan site that Curio isn't connected to.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Renomaly/Renomaly-Plugins",
@@ -59,13 +59,13 @@
     "AcceptsFeedback": true,
     "IsHide": false,
     "IsTestingExclusive": true,
-    "TestingAssemblyVersion": "0.1.0.107",
+    "TestingAssemblyVersion": "0.1.0.113",
     "TestingDalamudApiLevel": 15,
     "DownloadLinkTesting": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/curio/testing.zip",
     "DownloadLinkInstall": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/curio/testing.zip",
     "DownloadLinkUpdate": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/curio/testing.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1798193924
+    "LastUpdate": 1798197466
   },
   {
     "Author": "Renomaly",
