@@ -28,11 +28,11 @@
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/Renomaly/Renomaly-Plugins",
     "IconUrl": "https://raw.githubusercontent.com/Renomaly/Renomaly-Plugins/main/icons/chromalink.png",
-    "TestingAssemblyVersion": "1.0.1.16",
+    "TestingAssemblyVersion": "1.0.1.21",
     "TestingDalamudApiLevel": 15,
     "TestingChangelog": "First release (9 December 2026)\n\nNew\n\n- Sort players into groups by free company, friends, party, linkshells or by hand, and give each group its own nameplate colours, prefixes, titles and icons.\n- Colour names in chat by group, with nicknames, icons and highlights for mentions and keywords.\n- Get an alert when someone in a group comes nearby, joins your party, comes online or sends you a tell.\n- Give one person, or one of their characters, a look of their own.\n- Switch looks by situation: combat, duties, PvP, cutscenes and housing.",
     "DownloadLinkTesting": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/chromalink-testing/testing.zip",
-    "LastUpdate": 1798504499
+    "LastUpdate": 1798514794
   },
   {
     "Author": "Renomaly",
