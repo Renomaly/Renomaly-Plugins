@@ -28,11 +28,11 @@
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/Renomaly/Renomaly-Plugins",
     "IconUrl": "https://raw.githubusercontent.com/Renomaly/Renomaly-Plugins/main/icons/chromalink.png",
-    "TestingAssemblyVersion": "1.0.1.23",
+    "TestingAssemblyVersion": "1.0.1.28",
     "TestingDalamudApiLevel": 15,
     "TestingChangelog": "In testing\n\nFixed\n\n- Ctrl+Z and Ctrl+Y now undo and redo appearance changes, in the main window and in Quick edit.",
     "DownloadLinkTesting": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/chromalink-testing/testing.zip",
-    "LastUpdate": 1798522673
+    "LastUpdate": 1798524502
   },
   {
     "Author": "Renomaly",
