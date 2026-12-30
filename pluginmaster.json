@@ -28,11 +28,11 @@
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/Renomaly/Renomaly-Plugins",
     "IconUrl": "https://raw.githubusercontent.com/Renomaly/Renomaly-Plugins/main/icons/chromalink.png",
-    "TestingAssemblyVersion": "1.0.1.41",
+    "TestingAssemblyVersion": "1.0.1.47",
     "TestingDalamudApiLevel": 15,
     "TestingChangelog": "In testing\n\nNew\n\n- ChromaLink's windows have a top bar of their own, with People, Groups and Settings in it. Inspect, Undo and Redo are there too.\n- Minimise any ChromaLink window to a small bar, with the button or a double-click on its top. \"Open again\" is right under your mouse, and you can drag the bar anywhere.\n- The pin button has pin in place, click-through and opacity. Pins are remembered.\n- Alerts have a pop-up of their own: a panel of dark glass with a crystal in the player's name colour. Click it to open that player, or use its buttons to mute them or close it.\n- Drag an alert pop-up to choose where alerts appear. It waits while your mouse is over it.\n- The History page is gone, to keep things simple. Your alerts still pop up and play their sounds as you set them, on each person or group.\n\nFixed\n\n- Very long text in a pasted group code can no longer crash the game. Nameplates and chat cut it off.\n- Hidden characters in a pasted group code are taken out before they reach the game.\n- The window's colour and gold edge now reach right up to its sides.\n- Ctrl+Z and Ctrl+Y now undo and redo appearance changes, in the main window and in Quick edit.",
     "DownloadLinkTesting": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/chromalink-testing/testing.zip",
-    "LastUpdate": 1798626316
+    "LastUpdate": 1798630093
   },
   {
     "Author": "Renomaly",
