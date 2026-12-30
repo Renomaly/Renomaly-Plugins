@@ -101,5 +101,40 @@
     "DownloadLinkTesting": "https://github.com/Renomaly/EstateKeeper/releases/download/testing/EstateKeeper.zip",
     "DownloadCount": 164,
     "LastUpdate": 1798514229
+  },
+  {
+    "Author": "Renomaly",
+    "Name": "Whetstone",
+    "InternalName": "Whetstone",
+    "AssemblyVersion": "0.1.0.86",
+    "Description": "Whetstone guides you through a relic weapon one task at a time: what to do now, where to go and what comes next.\n\n• Guides for all six series, from A Relic Reborn to Phantom Weapons.\n• The weapon of every step in 3D, and a button to try it on.\n• A tracker for the relics of every job.\n• A shopping list for the relics you're working on.\n• An overlay that counts for you while you play and tells you when you have enough.\n\nWhetstone is still being tested. Where it can't see how far you are, it asks you.\n\nOpen with /whetstone.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Renomaly/Renomaly-Plugins",
+    "Tags": [
+      "relic",
+      "relics",
+      "weapons",
+      "guide",
+      "tracker",
+      "shopping list"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Make a relic weapon, one task at a time.",
+    "AcceptsFeedback": true,
+    "IconUrl": "https://raw.githubusercontent.com/Renomaly/Renomaly-Plugins/main/icons/whetstone.png",
+    "IsHide": false,
+    "IsTestingExclusive": true,
+    "TestingAssemblyVersion": "0.1.0.86",
+    "TestingDalamudApiLevel": 15,
+    "TestingChangelog": "The first testing build. It has a guide for all six relic series, a tracker and a shopping list.\n\nSome of it could only be tried with made-up characters, so these are the most useful things to look at:\n\n- Does Whetstone show the step you're really on?\n- If your weapon is halfway through a step, does the number or the question fit what the game says?\n- Whetstone adds up what each run gives your aetherwells, light, density, mahatma or knowledge crystal. That has only been tried with made-up runs, so does it fit what the game shows?\n- A Relic Reborn with one of the nine books: are the right enemies, dungeons, FATEs and leves ticked off?\n- Does it find relics that your retainers, glamour dresser or armoire hold, once you've opened them?\n- Does the warning that your relic isn't on show only when it really isn't?\n\nWhetstone never moves, buys, crafts or fights for you. What it remembers stays on your computer.",
+    "DownloadLinkTesting": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/whetstone/testing.zip",
+    "DownloadLinkInstall": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/whetstone/testing.zip",
+    "DownloadLinkUpdate": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/whetstone/testing.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1798596021
   }
 ]
