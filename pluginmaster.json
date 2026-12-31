@@ -104,10 +104,10 @@
   },
   {
     "Author": "Renomaly",
-    "Name": "Whetstone",
-    "InternalName": "Whetstone",
-    "AssemblyVersion": "0.1.0.86",
-    "Description": "Whetstone guides you through a relic weapon one task at a time: what to do now, where to go and what comes next.\n\n• Guides for all six series, from A Relic Reborn to Phantom Weapons.\n• The weapon of every step in 3D, and a button to try it on.\n• A tracker for the relics of every job.\n• A shopping list for the relics you're working on.\n• An overlay that counts for you while you play and tells you when you have enough.\n\nWhetstone is still being tested. Where it can't see how far you are, it asks you.\n\nOpen with /whetstone.",
+    "Name": "Relicarium",
+    "InternalName": "Relicarium",
+    "AssemblyVersion": "0.1.0.149",
+    "Description": "Relicarium guides you through a relic weapon one task at a time: what to do now, where to go and what comes next.\n\n• Guides for all six series, from A Relic Reborn to Phantom Weapons.\n• The weapon of every step in 3D, and a button to try it on.\n• A tracker for the relics of every job.\n• A shopping list for the relics you're working on.\n• An overlay that counts for you while you play and tells you when you have enough.\n\nRelicarium is still being tested. Where it can't see how far you are, it asks you.\n\nOpen with /relicarium.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Renomaly/Renomaly-Plugins",
     "Tags": [
@@ -125,16 +125,16 @@
     "LoadPriority": 0,
     "Punchline": "Make a relic weapon, one task at a time.",
     "AcceptsFeedback": true,
-    "IconUrl": "https://raw.githubusercontent.com/Renomaly/Renomaly-Plugins/main/icons/whetstone.png",
+    "IconUrl": "https://raw.githubusercontent.com/Renomaly/Renomaly-Plugins/main/icons/relicarium.png",
     "IsHide": false,
     "IsTestingExclusive": true,
-    "TestingAssemblyVersion": "0.1.0.86",
+    "TestingAssemblyVersion": "0.1.0.149",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "The first testing build. It has a guide for all six relic series, a tracker and a shopping list.\n\nSome of it could only be tried with made-up characters, so these are the most useful things to look at:\n\n- Does Whetstone show the step you're really on?\n- If your weapon is halfway through a step, does the number or the question fit what the game says?\n- Whetstone adds up what each run gives your aetherwells, light, density, mahatma or knowledge crystal. That has only been tried with made-up runs, so does it fit what the game shows?\n- A Relic Reborn with one of the nine books: are the right enemies, dungeons, FATEs and leves ticked off?\n- Does it find relics that your retainers, glamour dresser or armoire hold, once you've opened them?\n- Does the warning that your relic isn't on show only when it really isn't?\n\nWhetstone never moves, buys, crafts or fights for you. What it remembers stays on your computer.",
-    "DownloadLinkTesting": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/whetstone/testing.zip",
-    "DownloadLinkInstall": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/whetstone/testing.zip",
-    "DownloadLinkUpdate": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/whetstone/testing.zip",
+    "TestingChangelog": "Whetstone is now called Relicarium, and has a new icon. If you have Whetstone, install Relicarium first and remove Whetstone after that. Relicarium takes over its settings the first time it starts.\n\nNew since Whetstone 0.1.0.86:\n\n- Several relics at once, in the guide and on the overlay\n- A card and a sound when you've collected enough, and a card when a relic weapon is completed\n- The guide names the job that a relic quest is for, and knows what you skip with a second relic of a series\n- Pages show the total that is still needed, and every way to pay for it\n- Buttons on the overlay to pin it, make it see-through and pick its relics\n- For an Anima Weapon that takes umbrite and crystal sand, open the anima glass once and the guide counts what is really left\n\nSome of it could only be tried with made-up characters, so these are the most useful things to look at:\n\n- Does Relicarium show the step you're really on, also for a second relic of the same series?\n- Relicarium adds up what each run gives your aetherwells, light, density, mahatma or knowledge crystal. That has only been tried with made-up runs, so does it fit what the game shows?\n- When you complete a relic weapon, does its card come up once, for the right weapon?\n- A Relic Reborn with one of the nine books: are the right enemies, dungeons, FATEs and leves ticked off?\n- Does it find relics that your glamour dresser or armoire hold, once you've opened them?\n- Does the warning that your relic isn't on show only when it really isn't?\n\nRelicarium never moves, buys, crafts or fights for you. What it remembers stays on your computer.",
+    "DownloadLinkTesting": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/relicarium/testing.zip",
+    "DownloadLinkInstall": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/relicarium/testing.zip",
+    "DownloadLinkUpdate": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/relicarium/testing.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1798596021
+    "LastUpdate": 1798688876
   }
 ]
