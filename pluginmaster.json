@@ -133,9 +133,9 @@
     "DownloadLinkUpdate": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/relicarium/latest.zip",
     "DownloadLinkTesting": "https://github.com/Renomaly/Relicarium/releases/download/testing/Relicarium.zip",
     "DownloadCount": 6,
-    "LastUpdate": 1798896906,
-    "TestingAssemblyVersion": "0.1.0.313",
+    "LastUpdate": 1798898598,
+    "TestingAssemblyVersion": "0.1.0.317",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "New since 0.1.0.274:\n\n- When the density count reaches 2,000, Relicarium now says \"You can stop\", with a card, a line in the chat and a sound. Before, it could reach 2,000 and say nothing. Light for A Relic Reborn says \"You can probably stop\"\n- The \"You can stop\" card waits for the end of a fight, a cutscene or a loading screen, and both cards still come when you leave the duty at once\n- Relicarium has a new icon\n- The link to the source now opens Relicarium's own page on GitHub\n\nThese are the most useful things to look at:\n\n- When density gets to 2,000 in a run, do the card, the line in the chat and the sound come after the fight?\n- If you leave the duty at once, does the card still come after the loading screen?\n- When you hand a relic weapon in, does its completed card come up once, for the right weapon?\n\nWhat Relicarium remembers stays on your computer."
+    "TestingChangelog": "New since 0.1.0.274:\n\n- When the density count reaches 2,000, Relicarium now says \"You can stop\", with a card, a line in the chat and a sound. Before, it could reach 2,000 and say nothing. Light for A Relic Reborn says \"You can probably stop\"\n- The \"You can stop\" card waits for the end of a fight, a cutscene or a loading screen, and both cards still come when you leave the duty at once\n- The overlay now says when your Grand Company sells what an Anima Weapon still needs, with the price in company seals and how many you have. Before, only the guide said so\n- Relicarium has a new icon\n- The link to the source now opens Relicarium's own page on GitHub\n\nThese are the most useful things to look at:\n\n- When density gets to 2,000 in a run, do the card, the line in the chat and the sound come after the fight?\n- If you leave the duty at once, does the card still come after the loading screen?\n- When you hand a relic weapon in, does its completed card come up once, for the right weapon?\n\nWhat Relicarium remembers stays on your computer."
   }
 ]
