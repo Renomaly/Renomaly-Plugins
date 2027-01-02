@@ -127,14 +127,11 @@
     "Punchline": "Make a relic weapon, one task at a time.",
     "AcceptsFeedback": true,
     "IsHide": false,
-    "IsTestingExclusive": true,
-    "TestingAssemblyVersion": "0.1.0.274",
-    "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "Fixed since 0.1.0.266:\n\n- A run's time is now exactly the completion time that the game shows. It was about 5 seconds too long\n- The ready check should now sit right under the Duty Finder, and be as wide as it\n\nNew since 0.1.0.149:\n\n- The overlay has a new look. It shows every relic you're working on, recommends what to do next, and can be made narrower or minimised to a small bar. During a fight, clicks go through it to the game\n- A ready check under the Duty Finder says what would spoil a run for your relic before you join. The overlay repeats its warnings\n- Relicarium warns you when you're on the wrong job, when your relic isn't equipped, and when an Anima Weapon that needs density is broken. Press the warning on the overlay and it puts on your gear set or your relic, or opens the Repair window\n- Relic weapons glow in the 3D view, much as they do in the game\n- Keep favourite looks in the gallery, and compare two side by side\n- Hide relics you don't want to see, and drag the others into your own order\n- The shopping list is now called \"Still Needed\", and starts with one total for everything\n- For density, open the enhanced anima glass once and the count is exact until you close the game\n- Relicarium's logo should now show in Dalamud's plugin list\n- Time remaining now goes by the completion time that the game shows after a duty\n\nSome of it could only be tried with made-up characters, so these are the most useful things to look at:\n\n- After a duty, did Relicarium count the run, and does its time match the game's?\n- Relicarium adds up what each run gives your aetherwells, light, density, mahatma or knowledge crystal. Does it fit what the game shows?\n- Does the overlay stay out of the way in a duty and in a fight?\n- Is the ready check right about your relic, also with Unrestricted Party on?\n- If your relic breaks while you're collecting density, does the warning come up, and does pressing it open the Repair window?\n- When you complete a relic weapon, does its card come up once, for the right weapon?\n- Does Relicarium show the step you're really on, also for a second relic of the same series?\n\nRelicarium never moves, buys, crafts or fights for you. What it remembers stays on your computer.",
-    "DownloadLinkTesting": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/relicarium/testing.zip",
-    "DownloadLinkInstall": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/relicarium/testing.zip",
-    "DownloadLinkUpdate": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/relicarium/testing.zip",
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/relicarium/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/relicarium/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/relicarium/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1798881463
+    "LastUpdate": 1798883370
   }
 ]
