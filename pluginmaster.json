@@ -38,7 +38,7 @@
     "Author": "Renomaly",
     "Name": "Curio",
     "InternalName": "Curio",
-    "AssemblyVersion": "0.1.0.196",
+    "AssemblyVersion": "0.1.0.198",
     "Description": "Curio — Your adventures, one sticker at a time.\n\nA personal sticker album for your FFXIV collections. Discover what you're missing and how to get your next sticker.\n\n• Track nine collections, from mounts to minions and hairstyles.\n• Get personalised suggestions and pin your own goals.\n• Listen to orchestrion rolls before collecting them.\n• See what you can collect today and afford with your currencies.\n• Find locations on the map or teleport nearby.\n\nOpen with /curio.\n\nAcquisition data from FFXIV Collect. Curio is not affiliated with FFXIV Collect.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Renomaly/Renomaly-Plugins",
@@ -62,14 +62,14 @@
     "AcceptsFeedback": true,
     "IsHide": false,
     "IsTestingExclusive": true,
-    "TestingAssemblyVersion": "0.1.0.196",
+    "TestingAssemblyVersion": "0.1.0.198",
     "TestingDalamudApiLevel": 15,
     "DownloadLinkTesting": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/curio/testing.zip",
     "DownloadLinkInstall": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/curio/testing.zip",
     "DownloadLinkUpdate": "https://github.com/Renomaly/Renomaly-Plugins/releases/download/curio/testing.zip",
-    "DownloadCount": 20,
-    "DownloadsBefore": 16,
-    "LastUpdate": 1798883733
+    "DownloadCount": 22,
+    "DownloadsBefore": 18,
+    "LastUpdate": 1798884955
   },
   {
     "Author": "Renomaly",
